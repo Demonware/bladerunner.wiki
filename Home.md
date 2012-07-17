@@ -1,1 +1,1 @@
-Welcome to the bladerunner wiki!
+Coming soon: version 2.0 and the wiki documentation to support it.
