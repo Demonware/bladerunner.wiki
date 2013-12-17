@@ -1,8 +1,13 @@
-Apologies for the lack of prior release/patch notes. I'll try to maintain this page going forward.
+3.7.1 (December 17, 2013)
+=========================
+
+- unicode bugfix for python2.7
+- started using patch level versioning
 
 3.7 (December 3, 2013)
 ======================
 
+- Start of changelog
 - Added Sphinx autodoc configs used in the pythonhosted docs
 - Updated urls in setup.py
 - Added support for outputting to a specified file instead of stdout
