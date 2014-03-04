@@ -1,3 +1,8 @@
+3.7.3 (March 3, 2014)
+=====================
+
+- bug in unicode output from command execution
+
 3.7.2 (December 17, 2013)
 =========================
 
