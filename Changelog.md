@@ -1,3 +1,10 @@
+4.0.0 (March 27, 2014)
+======================
+
+- adds run_threaded method (see example in the docs)
+- adds support to use a list as the the options "password" key for multiple attempts
+- refactored code, changed to absolute imports, should allow for easier testing
+
 3.7.3 (March 3, 2014)
 =====================
 
