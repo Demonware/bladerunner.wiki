@@ -1,3 +1,9 @@
+4.0.1 (April 3, 2014)
+=====================
+
+- added `--debug` flag to stream the ssh connection to stdout and also optionally supply -vv's to ssh
+- added `--windows-line-endings` and `--unix-line-endings` to force either line ending type (default is whatever your return of `os.linesep` is)
+
 4.0.0 (March 27, 2014)
 ======================
 
