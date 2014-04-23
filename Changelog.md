@@ -1,3 +1,11 @@
+4.0.2 (April 22, 2014)
+======================
+
+- added support for apple computers including output formatting and defaulting their line endings to unix style (cause of no output from commands when issued from a mac - should be fixed now)
+- refactored progressbar, increased test coverage
+- bug in prompting for jumpbox user's password fixed
+- converted test runner to py.test - no tests have switched yet, plans to move from unittest->pytest in the works
+
 4.0.1 (April 3, 2014)
 =====================
 
