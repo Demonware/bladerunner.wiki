@@ -1,3 +1,8 @@
+4.0.3 (April 22, 2014)
+======================
+
+- output display bugfix and regression test for using progressbar from command line
+
 4.0.2 (April 22, 2014)
 ======================
 
