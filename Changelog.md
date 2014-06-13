@@ -1,3 +1,10 @@
+4.0.7 (June 12, 2014)
+=====================
+
+- adds --flat and --width flags for more outputting options when the ASCII box might not work well
+- bugfixes in progressbar, sending more updates than originally anticipated no longer moves past 100%
+- various other formatting and outputting fixes from 4.0.3 to now, added more tests
+
 4.0.3 (April 22, 2014)
 ======================
 
