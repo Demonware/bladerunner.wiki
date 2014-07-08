@@ -1,3 +1,13 @@
+4.0.8 (July 7, 2014)
+====================
+
+- fixes stability issues in using the progressbar incorrectly
+- allows the use of tuples anywhere lists were previously allowed (command, password, prompts or server lists)
+- adds full test coverage with py.test
+- fixed bug with empty string/bytes output in prompt guessing
+- fixed bug in interrupts only being thrown during command timeouts when using a jump host
+- removes unittest as a dependency
+
 4.0.7 (June 12, 2014)
 =====================
 
