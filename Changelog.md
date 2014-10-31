@@ -1,3 +1,15 @@
+4.1.1 (October 31, 2014)
+========================
+
+- passwords that Bladerunner knows about will be replaced with *'s in the output formatting if the terminal echos the password for whatever reason
+
+4.1.0 (October 27, 2014)
+========================
+
+- introduces BladerunnerInteractive objects (with multi-threading support)
+- improved/added to documentation on https://pythonhosted.org/bladerunner/
+- adds run_interactive and associated methods to Bladerunner.base object
+
 4.0.8 (July 7, 2014)
 ====================
 
