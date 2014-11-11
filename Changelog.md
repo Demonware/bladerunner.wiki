@@ -1,3 +1,8 @@
+4.1.2 (November 10, 2014)
+=========================
+
+- bugfix for 4.1.1 when using password lists
+
 4.1.1 (October 31, 2014)
 ========================
 
