@@ -1,3 +1,9 @@
+4.1.3 (February 2, 2015)
+========================
+
+- adds repr to BladerunnerInteractive objects
+- various bug fixes and improvements to setup.py
+
 4.1.2 (November 10, 2014)
 =========================
 
