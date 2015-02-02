@@ -2,7 +2,7 @@
 ========================
 
 - adds repr to BladerunnerInteractive objects
-- various bug fixes and improvements to setup.py
+- various bug fixes and improvements to setup.py (thanks to [berkerpeksag](https://github.com/berkerpeksag))
 
 4.1.2 (November 10, 2014)
 =========================
