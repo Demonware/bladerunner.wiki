@@ -6,7 +6,7 @@
 - support for learning prompts with ANSI colors, weird tabs, whatever. (if the shell is consistently variable though, Bladerunner could still run into problems (for instance, a prompt with Epoch time in it))
 - added pypy and pypy3 to the list of python versions Bladerunner is tested against
 - in the case where the results being displayed to the user are unable to be written to the terminal (due to `LC_LANG` or otherwise), rather than falling back to CSV where potentially the same issue will happen again, the fallback has been changed to prompting the user to write the results out to a file
-- better error handling of network connection errors. introduces `err -7: Could not connect to remote server`. this error is raised if the initial ssh connection cannot be established, and/or when there is a connection refused or network unreachable error when going from a jumpbox to another host.
+- better error handling of network connection errors. introduces `Could not connect to remote server (err: -7)`. this error is raised if the initial ssh connection cannot be established, and/or when there is a connection refused or network unreachable error when going from a jumpbox to another host.
 
 4.1.4 (February 3, 2015)
 ========================
