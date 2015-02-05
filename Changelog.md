@@ -1,3 +1,13 @@
+4.1.5 (February 5, 2015)
+========================
+
+- more consistent unicode handling. Encoding and decoding will now try utf-8, latin-1, and utf-16; in that order, with the codecs module
+- Bladerunner will now attempt to learn the initial prompt when logging into a host without using a jumpbox, if the host allows you to login without a password and the prompt is not known to Bladerunner (not learned and not passed in via arguments). There are some technical limitations in doing this when using a jumpbox, so if that is your situation, the current workaround is to provide the host-after-the-jumpbox's prompt to Bladerunner via the "shell_prompts" options list, or via the `-m` flag on the command line
+- support for learning prompts with ANSI colors, weird tabs, whatever. (if the shell is consistently variable though, Bladerunner could still run into problems (for instance, a prompt with Epoch time in it))
+- added pypy and pypy3 to the list of python versions Bladerunner is tested against
+- in the case where the results being displayed to the user are unable to be written to the terminal (due to `LC_LANG` or otherwise), rather than falling back to CSV where potentially the same issue will happen again, the fallback has been changed to prompting the user to write the results out to a file
+- better error handling of network connection errors. introduces `err -7: Could not connect to remote server`. this error is raised if the initial ssh connection cannot be established, and/or when there is a connection refused or network unreachable error when going from a jumpbox to another host.
+
 4.1.4 (February 3, 2015)
 ========================
 
