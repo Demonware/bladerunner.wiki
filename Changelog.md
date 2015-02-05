@@ -1,3 +1,8 @@
+4.1.4 (February 3, 2015)
+========================
+
+- CLI script removed in favor of using entry_points (thanks to [berkerpeksag](https://github.com/berkerpeksag) :+1:)
+
 4.1.3 (February 2, 2015)
 ========================
 
