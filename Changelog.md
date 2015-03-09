@@ -1,3 +1,10 @@
+4.1.6 (March 9, 2015)
+=====================
+
+- `Bladerunner.interactive` and `Bladerunner.setup_interactive` now both accept an optional kwarg `connect` which defaults to `True`; it is used to make the intial connection to the interactive sessions when they are created or `False` to wait until a command is run on them later.
+- `Bladerunner.setup_interactive` is now a threaded function. All interactive sessions created this way will happen in parallel now (including sessions created during `run_interactive`'s optional 2nd positional argument)
+- `Bladerunner.end_interactive` is now a threaded function. You can use this at the end of your scripts in order to terminate all interactive sessions in parallel. If no call to `.end_interactive()` is made, the sessions will be closed by your interpreter on SystemExit (probably in serial).
+
 4.1.5 (February 5, 2015)
 ========================
 
